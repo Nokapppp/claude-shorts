@@ -41,9 +41,9 @@ export const HookOverlay: React.FC<HookOverlayProps> = ({ line1, line2 }) => {
     <div
       style={{
         position: "absolute",
-        top: 40,
-        left: 40,
-        right: 40,
+        top: 210,
+        left: 60,
+        right: 150,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

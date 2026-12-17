@@ -51,7 +51,7 @@ export const BounceCaptions: React.FC<BounceCaptionsProps> = ({
     <div
       style={{
         position: "absolute",
-        bottom: 350,
+        bottom: 450,
         left: 40,
         right: 40,
         display: "flex",

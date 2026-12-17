@@ -59,7 +59,7 @@ ffmpeg -y -i input.mp4 \
 | Buffer Size | 20 Mbps |
 | Audio Codec | AAC |
 | Audio Bitrate | 128 kbps |
-| Sample Rate | 44.1 kHz |
+| Sample Rate | 48 kHz |
 | Container | MP4 |
 | Pixel Format | yuv420p |
 | Max File Size | 287 MB |
@@ -70,7 +70,7 @@ ffmpeg -y -i input.mp4 \
     -c:v libx264 -preset slow -crf 18 \
     -maxrate 10M -bufsize 20M \
     -af loudnorm=I=-14:TP=-1:LRA=11 \
-    -c:a aac -b:a 128k -ar 44100 \
+    -c:a aac -b:a 128k -ar 48000 \
     -pix_fmt yuv420p -movflags +faststart \
     output_tt.mp4
 ```
@@ -81,7 +81,7 @@ ffmpeg -y -i input.mp4 \
     -c:v h264_nvenc -preset p5 -tune hq \
     -cq 18 -maxrate 10M -bufsize 20M \
     -af loudnorm=I=-14:TP=-1:LRA=11 \
-    -c:a aac -b:a 128k -ar 44100 \
+    -c:a aac -b:a 128k -ar 48000 \
     -pix_fmt yuv420p -movflags +faststart \
     output_tt.mp4
 ```
@@ -101,7 +101,7 @@ ffmpeg -y -i input.mp4 \
 | Buffer Size | 10 Mbps |
 | Audio Codec | AAC |
 | Audio Bitrate | 128 kbps |
-| Sample Rate | 44.1 kHz |
+| Sample Rate | 48 kHz |
 | Container | MP4 |
 | Pixel Format | yuv420p |
 | Max File Size | 250 MB |
@@ -113,7 +113,7 @@ ffmpeg -y -i input.mp4 \
     -b:v 4500k -maxrate 5000k -bufsize 10M \
     -profile:v high -level 4.2 \
     -af loudnorm=I=-14:TP=-1:LRA=11 \
-    -c:a aac -b:a 128k -ar 44100 \
+    -c:a aac -b:a 128k -ar 48000 \
     -pix_fmt yuv420p -movflags +faststart \
     output_ig.mp4
 ```
@@ -130,7 +130,7 @@ All platforms have UI overlays that consume screen space. Values below are the m
 | Right | 120px | 150px | 100px | 150px |
 | Safe Area | 900x1450px | 870x1420px | 940x1370px | 870x1260px |
 
-Caption position at 350px from bottom clears TikTok (320px) and Instagram (340px). For YouTube Shorts safety, 400px+ is recommended. For universal cross-platform safety, 450px+ is ideal.
+Captions sit 450px from the bottom (universal safe zone) and the hook overlay starts 210px from the top, so text clears TikTok, Shorts and Reels UI.
 
 ## Audio Normalization
 
