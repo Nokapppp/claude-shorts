@@ -95,7 +95,9 @@ async function main() {
   console.log(JSON.stringify({ action: "bundle", status: "complete", time_sec: bundleTime }));
 
   // Open shared browser instance
-  const browser = await openBrowser("chrome");
+  // Optional: use an existing Chrome/Chromium instead of downloading one
+  const browserExecutable = process.env.REMOTION_BROWSER_EXECUTABLE || null;
+  const browser = await openBrowser("chrome", browserExecutable ? { browserExecutable } : {});
 
   const results = [];
 

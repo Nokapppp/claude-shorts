@@ -290,6 +290,13 @@ file size is within platform limits, video codec is H.264, duration is 3-90 seco
 If any file fails, report the issues to the user. Failed files should be re-rendered
 or re-exported before delivery.
 
+## Music Videos (songs, teasers, performance clips)
+
+The transcript-based scoring assumes speech. For music content:
+- Ask the user for timecodes (drop, chorus, best visual moment) instead of scoring the transcript; skip Step 4 scoring.
+- Whisper output on sung vocals is unreliable: render with `captions: []` (hook overlay only) unless the user provides the lyrics to correct the captions.
+- Keep the original audio as-is up to export; export.sh normalizes to -14 LUFS, AAC 48 kHz.
+
 ## Important Rules
 
 1. **Always run preflight** before any processing

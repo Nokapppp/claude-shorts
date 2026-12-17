@@ -69,7 +69,7 @@ encode_tiktok() {
             -c:v h264_nvenc -preset p5 -tune hq \
             -cq 18 -maxrate 10M -bufsize 20M \
             -af loudnorm=I=-14:TP=-1:LRA=11 \
-            -c:a aac -b:a 128k -ar 44100 \
+            -c:a aac -b:a 128k -ar 48000 \
             -pix_fmt yuv420p -movflags +faststart \
             "$output" 2>/dev/null
     else
@@ -77,7 +77,7 @@ encode_tiktok() {
             -c:v libx264 -preset slow -crf 18 \
             -maxrate 10M -bufsize 20M \
             -af loudnorm=I=-14:TP=-1:LRA=11 \
-            -c:a aac -b:a 128k -ar 44100 \
+            -c:a aac -b:a 128k -ar 48000 \
             -pix_fmt yuv420p -movflags +faststart \
             "$output" 2>/dev/null
     fi
@@ -91,7 +91,7 @@ encode_instagram() {
             -b:v 4500k -maxrate 5000k -bufsize 10M \
             -profile:v high -level 4.2 \
             -af loudnorm=I=-14:TP=-1:LRA=11 \
-            -c:a aac -b:a 128k -ar 44100 \
+            -c:a aac -b:a 128k -ar 48000 \
             -pix_fmt yuv420p -movflags +faststart \
             "$output" 2>/dev/null
     else
@@ -100,7 +100,7 @@ encode_instagram() {
             -b:v 4500k -maxrate 5000k -bufsize 10M \
             -profile:v high -level 4.2 \
             -af loudnorm=I=-14:TP=-1:LRA=11 \
-            -c:a aac -b:a 128k -ar 44100 \
+            -c:a aac -b:a 128k -ar 48000 \
             -pix_fmt yuv420p -movflags +faststart \
             "$output" 2>/dev/null
     fi

@@ -16,7 +16,7 @@ Best for: Business, education, motivation, "guru" content.
 | Text Color | White (#FFFFFF) |
 | Active Word | Yellow (#FFD700) |
 | Text Shadow | 3px solid black outline (all 4 directions) |
-| Position | Bottom: 350px from bottom edge |
+| Position | Bottom: 450px from bottom edge |
 | Animation | Pop-in spring: {mass:1, damping:12, stiffness:200} |
 | Timing | Page appears at first word, disappears after last word |
 
@@ -40,7 +40,7 @@ Best for: Entertainment, reactions, challenges, high-energy content.
 | Combine Window | 600ms |
 | Text Color | Rotating (see below) |
 | Text Shadow | 4px solid black outline (all 4 directions) |
-| Position | Bottom: 350px from bottom edge |
+| Position | Bottom: 450px from bottom edge |
 | Animation | Bouncy scale: 70% → ~120% → 100% |
 | Spring Config | {mass:1, damping:8, stiffness:180} |
 
@@ -71,7 +71,7 @@ Best for: Professional, interviews, calm content, podcasts.
 | Text Color | White (#FFFFFF) |
 | Active Word | Light gray (#E0E0E0) |
 | Text Shadow | 2px 2px 8px rgba(0,0,0,0.6) — soft shadow |
-| Position | Bottom: 350px from bottom edge |
+| Position | Bottom: 450px from bottom edge |
 | Animation | Fade-in opacity 0→1 over 6 frames (200ms at 30fps) |
 
 **Visual reference**: Minimal, readable, doesn't distract from the speaker. Subtle active-word highlighting through slight color change rather than bold contrast.

@@ -42,7 +42,7 @@ export const CleanCaptions: React.FC<CleanCaptionsProps> = ({ captions }) => {
     <div
       style={{
         position: "absolute",
-        bottom: 350,
+        bottom: 450,
         left: 60,
         right: 60,
         display: "flex",
